@@ -9,7 +9,7 @@ copy of this private repo to the public portfolio repo on every push to `main`.
 2. Build a `staging/` directory containing ONLY the allowlisted paths
 3. Verify the staged README hero, PNG signature and provenance link; abort before the public checkout changes if anything is missing
 4. Grep for `sk-ant-` and other credential patterns — abort if any match
-5. Run `secretlint` against the staging tree (Node 26, npm 11.6.2, `npm ci --ignore-scripts` in the staging tree)
+5. Run `secretlint` against the staging tree (Node 26, npm 11.20.0, `npm ci --ignore-scripts` in the staging tree)
 6. Clone the public repo using `PAT_PUBLIC_REPO`
 7. rsync staging content into the public repo (preserving `.git/`)
 8. Commit and push to `main` of the public repo
