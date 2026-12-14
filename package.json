@@ -52,7 +52,7 @@
   },
   "overrides": {
     "undici": "^7.29.0",
-    "sharp": "^0.35.5",
+    "sharp": "$sharp",
     "adm-zip": "^0.6.1",
     "promptfoo": {
       "@hono/node-server": "^2.1.6",
